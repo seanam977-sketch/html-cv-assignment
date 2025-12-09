@@ -1,2 +1,2 @@
-# html-cv-assignment
-This is a 
+# html-cv
+This is my html cv
